@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   companyName: "Axis & Insights",
   founderName: "Vikram Ramesh",
   email: "admin.axisandinsights@gmail.com",
-  linkedinUrl: "https://www.linkedin.com/",
+  linkedinUrl: "https://www.linkedin.com/company/axisandinsights/",
   locationLabel: "India · Working across global time zones",
 };
 
